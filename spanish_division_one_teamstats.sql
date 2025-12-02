@@ -1,0 +1,31 @@
+CREATE TABLE la_liga_standings (
+    team_id         INT IDENTITY(1,1) PRIMARY KEY,
+    team_name       VARCHAR(100) NOT NULL UNIQUE,
+    season          VARCHAR(20) DEFAULT '2025-2026',
+    games_played    INT NOT NULL,
+    wins            INT NOT NULL,
+    losses          INT NOT NULL,
+    draw            INT NOT NULL,
+);
+
+INSERT INTO la_liga_standings (team_name, games_played, wins, losses, draws) VALUES
+               ('Real Madrid', 12, 10, 1, 1),
+                                                                                 ('Barcelona', 12, 9, 2, 1),
+                                                                                 ('Villarreal', 12, 8, 2, 2),
+                                                                                 ('Atlético Madrid', 12, 7, 1, 4),
+                                                                                 ('Real Betis', 12, 5, 2, 5),
+                                                                                 ('Espanyol', 12, 5, 4, 3),
+                                                                                 ('Getafe', 12, 5, 5, 2),
+                                                                                 ('Athletic Bilbao', 12, 5, 5, 2),
+                                                                                 ('Sevilla', 12, 5, 6, 1),
+                                                                                 ('Alavés', 12, 4, 5, 3),
+                                                                                 ('Elche', 12, 3, 3, 6),
+                                                                                 ('Rayo Vallecano', 12, 4, 5, 3),
+                                                                                 ('Celta Vigo', 12, 2, 7, 3),
+                                                                                 ('Real Sociedad', 12, 3, 5, 4),
+                                                                                 ('Real Mallorca', 12, 3, 6, 3),
+                                                                                 ('Osasuna', 12, 3, 7, 2),
+                                                                                 ('Valencia', 12, 2, 6, 4),
+                                                                                 ('Girona', 12, 2, 6, 4),
+                                                                                 ('Levante', 12, 2, 7, 3),
+                                                                                 ('Real Oviedo', 12, 2, 8, 2);
